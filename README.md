@@ -34,7 +34,7 @@ Clone Repo:
 Change Directory: 
 ```cd inventory-management-system```
 
-In ```Inventory.java``` , replace SRC_DIR with your actual installation directory, don't use ~, $HOME, or $PWD
+In ```Inventory.java``` , replace SRC_DIR with your actual ```.../inventory-management-system/src/``` directory, don't use ~, $HOME, or $PWD
 
 Build: 
 ```javac -cp "lib/gson-2.10.1.jar" src/*.java```
