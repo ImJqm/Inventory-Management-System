@@ -14,7 +14,7 @@ public class Inventory {
   // PLEASE REPLACE SRC_DIR with the directory your ims is installed in
   private static final String FILE_PATH = "./inventory.json";
   private static final String TMP_FILE_PATH = "/tmp/ims_temp";
-  private static final String SRC_DIR = "/home/james/ims/src/";
+  private static final String SRC_DIR = "/home/james/inventory-management-system/src/";
 
   // creates arraylist of products
   private ArrayList<Product> listings = new ArrayList<Product>();
